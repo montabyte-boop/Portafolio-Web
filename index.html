@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio web profesional de Juan Pablo Montalvo García — Redes, Infraestructura TI y Desarrollo de Software.">
+  <title>Juan Pablo Montalvo García | Portafolio Profesional TI</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#inicio" class="brand" aria-label="Inicio — Juan Pablo Montalvo">
+        <span class="brand-mark">JM</span>
+        <span class="brand-text">Juan Pablo Montalvo</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="menu-principal" class="site-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#habilidades">Stack Técnico</a></li>
+          <li><a href="#trayectoria">Trayectoria</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Irapuato, Guanajuato • Estudiante de 7.º Semestre de Ingeniería en Informática (ITESI)</p>
+          <h1>Juan Pablo Montalvo García</h1>
+          <p class="hero-subtitle">Redes, Infraestructura TI y Desarrollo de Software</p>
+          <p class="hero-value">
+            Diagnostico redes, brindo soporte técnico de hardware y desarrollo aplicaciones conectadas a bases de datos utilizando Cisco Packet Tracer, C#, Python, MySQL y Git.
+          </p>
+          <div class="hero-actions">
+            <a href="docs/CV_Juan_Pablo_Montalvo.pdf" class="btn btn-primary" download>Descargar CV (PDF)</a>
+            <a href="https://github.com/montabyte-boop" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="#contacto" class="btn btn-ghost">Contactar</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Resumen de perfil técnico">
+          <h2>Enfoque Profesional</h2>
+          <ul class="summary-list">
+            <li><strong>Certificación:</strong> Cisco Networking Academy — Direccionamiento de red y diagnóstico básico.</li>
+            <li><strong>Formación técnica:</strong> Soporte y Mantenimiento de Equipo de Cómputo (CECYTE).</li>
+            <li><strong>Desarrollo y datos:</strong> Aplicaciones en .NET MAUI / C#, Python y MySQL, además de proyectos de gestión automotriz.</li>
+            <li><strong>Modalidad de interés:</strong> Prácticas, residencias o puesto inicial en redes, soporte o infraestructura.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Catálogo de Proyectos</h2>
+          <p>Proyectos académicos y técnicos enfocados en desarrollo de aplicaciones en .NET MAUI, gestión automotriz, conectividad de red y control de versiones.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card project-featured">
+            <div class="project-media">
+              <img src="assets/app-menu-principal.webp" alt="Interfaz principal de la aplicación en .NET MAUI mostrando módulos Operación Aritmética, Agenda, Autos y Agenda2" loading="lazy">
+            </div>
+            <div class="project-body">
+              <span class="project-badge-top">Proyecto Destacado • Vista Detallada</span>
+              <h3>Aplicación Multiplataforma en .NET MAUI y Agenda</h3>
+              <p>
+                Aplicación desarrollada en .NET MAUI con inicio de sesión, menú de módulos y administración CRUD de contactos (alta, búsqueda por ID o nombre, actualización con fotografía y eliminación) conectada a servicios y base de datos.
+              </p>
+              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
+                <li>C# / .NET MAUI</li>
+                <li>Python</li>
+                <li>MySQL</li>
+                <li>Git / GitHub</li>
+              </ul>
+              <div class="project-links">
+                <button type="button" class="btn btn-primary btn-sm" id="abrir-modal-proyecto" aria-haspopup="dialog" aria-controls="modal-proyecto">
+                  Ver arquitectura y detalles
+                </button>
+                <a href="https://github.com/montabyte-boop" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                  Perfil GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/proyecto-git-api.svg" alt="Flujo de trabajo de control de versiones Git con SSH y scripts de ejecución para gestión automotriz" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Sistema de Gestión Automotriz</h3>
+              <p>
+                Proyecto independiente de la aplicación .NET MAUI, enfocado en la organización de archivos, scripts de arranque (<code>iniciar-autopro.bat</code>) y flujos de trabajo en repositorio para procesos automotrices.
+              </p>
+              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
+                <li>Scripts (.bat)</li>
+                <li>Git / GitHub</li>
+                <li>Gestión de Entorno</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/excashh/gestion-automotriz-/blob/main/iniciar-autopro.bat" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                  Ver en GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/proyecto-redes-cisco.svg" alt="Diagrama de topología de red con router IPv4 e IPv6 y switches LAN configurados en Cisco Packet Tracer" loading="lazy">
+            </div>
+            <div class="project-body">
+              <h3>Direccionamiento de Red y Diagnóstico Básico (Cisco)</h3>
+              <p>
+                Implementación de esquemas de direccionamiento IPv4 e IPv6, configuración básica de routers y switches Cisco y verificación de conectividad extremo a extremo para aislar fallas en capas física, de enlace y de red.
+              </p>
+              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
+                <li>Cisco Packet Tracer</li>
+                <li>IPv4 / IPv6</li>
+                <li>Routers y Switches</li>
+                <li>Diagnóstico de Red</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/montabyte-boop" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">
+                  Perfil GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>Stack Tecnológico y Habilidades</h2>
+          <p>Conocimientos técnicos organizados por área de especialidad.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Redes e Infraestructura</h3>
+            <ul>
+              <li>Direccionamiento de red (IPv4 / IPv6)</li>
+              <li>Configuración básica de routers y switches Cisco</li>
+              <li>Diagnóstico básico de conectividad</li>
+              <li>Cisco Packet Tracer</li>
+              <li>Ensamble y mantenimiento preventivo/correctivo de PCs</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Lenguajes y Desarrollo</h3>
+            <ul>
+              <li>C# y .NET MAUI (interfaces multiplataforma)</li>
+              <li>Python (servicios backend y scripts)</li>
+              <li>HTML5, CSS3 y JavaScript (desarrollo web)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Bases de Datos y Herramientas</h3>
+            <ul>
+              <li>MySQL (diseño relacional y consultas CRUD)</li>
+              <li>Git y GitHub (flujo colaborativo y llaves SSH)</li>
+              <li>Postman (pruebas de integración y endpoints)</li>
+              <li>Microsoft Office y Google Workspace</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3>Competencias Profesionales e Idiomas</h3>
+            <ul>
+              <li>Español (nativo) e Inglés (nivel intermedio)</li>
+              <li>Resolución metódica de problemas paso a paso</li>
+              <li>Coordinación y organización de equipos de trabajo</li>
+              <li>Atención al cliente y control responsable de cuentas</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="trayectoria" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Trayectoria y Formación</h2>
+          <p>Formación académica, certificaciones vigentes y experiencia operativa.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2026 — Actualidad</span>
+            <h3>Certificación: Network Addressing and Basic Troubleshooting</h3>
+            <p class="timeline-org">Cisco Networking Academy • Instituto Tecnológico Superior de Irapuato (ITESI)</p>
+            <p>Acreditación emitida en marzo de 2026 (ID: <code>19c59334-4550-4295-924e-3cb8b0aa5596</code>) en protocolos de capa física y enlace, direccionamiento IPv6, routers/switches Cisco y resolución básica de fallas de red.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">En curso (7.º Semestre)</span>
+            <h3>Ingeniería en Informática</h3>
+            <p class="timeline-org">Instituto Tecnológico Superior de Irapuato (ITESI) — Irapuato, Guanajuato</p>
+            <p>Enfoque en administración de redes, administración de servidores, bases de datos y desarrollo de software, además de prestación de servicio social en el área de tutorías.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">Experiencia Actual (~1 año)</span>
+            <h3>Repartidor y Vendedor en Ruta</h3>
+            <p class="timeline-org">Sector Comercial — Irapuato, Guanajuato</p>
+            <p>Operación de ruta de entrega en camioneta, atención respetuosa y directa a clientes, resguardo de unidad vehicular y cuadre diario de inventarios y cuentas de venta.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">Participación Cívica</span>
+            <h3>Coordinador de Grupo en Jornada Electoral</h3>
+            <p class="timeline-org">Instituto Nacional Electoral (INE)</p>
+            <p>Coordinación y organización operativa de un equipo de aproximadamente 6 personas durante la jornada electoral y verificación de conteo.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-date">Formación Media Superior</span>
+            <h3>Carrera Técnica en Soporte y Mantenimiento de Equipo de Cómputo</h3>
+            <p class="timeline-org">CECYTE — Irapuato, Guanajuato</p>
+            <p>Diagnóstico de fallas de hardware y software, ensamble físico de computadoras, mantenimiento preventivo/correctivo y fundamentos de redes locales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Contacto</h2>
+          <p>
+            Disponible para oportunidades de prácticas profesionales, residencias o posiciones junior en redes, soporte técnico e infraestructura TI.
+          </p>
+          <ul class="contact-links">
+            <li>
+              <strong>Correo electrónico:</strong>
+              <a href="mailto:garciamonta8@gmail.com">garciamonta8@gmail.com</a>
+            </li>
+            <li>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/montabyte-boop" target="_blank" rel="noopener noreferrer">github.com/montabyte-boop</a>
+            </li>
+            <li>
+              <strong>Teléfono:</strong>
+              <a href="tel:+524622680837">462 268 0837</a>
+            </li>
+            <li>
+              <strong>Ubicación:</strong> Irapuato, Guanajuato, México
+            </li>
+          </ul>
+        </div>
+
+        <form id="formulario-contacto" class="contact-form" novalidate>
+          <h3>Envíame un mensaje</h3>
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana López" required>
+            <span class="error-msg" id="error-nombre" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="nombre@empresa.com" required>
+            <span class="error-msg" id="error-correo" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe los detalles de la vacante o proyecto..." required></textarea>
+            <span class="error-msg" id="error-mensaje" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Validar y preparar envío</button>
+          <p class="form-feedback" id="estado-formulario" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Juan Pablo Montalvo García. Portafolio profesional desarrollado con HTML5, CSS3 y JavaScript.</p>
+      <div class="footer-links">
+        <a href="https://github.com/montabyte-boop" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:garciamonta8@gmail.com">Correo</a>
+        <a href="docs/CV_Juan_Pablo_Montalvo.pdf" download>CV en PDF</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal-proyecto" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-titulo" hidden>
+    <div class="modal-backdrop" id="cerrar-modal-fondo"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-titulo">Arquitectura y Detalles: Aplicación en .NET MAUI y Agenda</h3>
+        <button type="button" class="modal-close" id="cerrar-modal-btn" aria-label="Cerrar ventana de detalles">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          Aplicación multiplataforma desarrollada en .NET MAUI (independiente del proyecto de gestión automotriz) que integra autenticación de usuarios, menú principal con módulos y gestión CRUD completa de contactos.
+        </p>
+
+        <h4>1. Arquitectura del Sistema</h4>
+        <ul>
+          <li><strong>Capa de Presentación (.NET MAUI / C#):</strong> Pantallas de inicio de sesión, menú principal y vistas de <em>Agenda 2</em> para agregar, buscar por ID o nombre, actualizar datos con fotografía y eliminar contactos.</li>
+          <li><strong>Capa de Servicios y Datos:</strong> Integración con lógica de aplicación, consultas y almacenamiento persistente de registros y archivos asociados.</li>
+        </ul>
+
+        <h4>2. Retos Técnicos Superados</h4>
+        <ul>
+          <li><strong>Flujo de consulta y actualización de registros:</strong> Implementación de búsqueda por ID o nombre y actualización de campos de contacto incluyendo captura/selección de fotografía.</li>
+          <li><strong>Organización de pantallas y navegación:</strong> Estructura clara entre inicio de sesión, menú principal y operaciones CRUD en Agenda 2.</li>
+        </ul>
+
+        <h4>3. Evidencia Visual de la Aplicación (.NET MAUI)</h4>
+        <div class="modal-gallery">
+          <figure>
+            <img src="assets/app-login.webp" alt="Pantalla de inicio de sesión de la aplicación en .NET MAUI" loading="lazy">
+            <figcaption>Autenticación de usuarios (Login)</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/app-menu-principal.webp" alt="Menú principal de la aplicación en .NET MAUI" loading="lazy">
+            <figcaption>Menú principal de módulos</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/app-agenda-crud.webp" alt="Menú de operaciones CRUD en Agenda 2" loading="lazy">
+            <figcaption>Opciones CRUD en Agenda 2</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/app-buscar-contacto.webp" alt="Pantalla de búsqueda de contacto por ID o nombre en .NET MAUI" loading="lazy">
+            <figcaption>Búsqueda por ID o nombre</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/app-actualizar-contacto.webp" alt="Formulario de actualización de contacto con fotografía en .NET MAUI" loading="lazy">
+            <figcaption>Actualización de datos y foto</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="https://github.com/montabyte-boop" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Ver perfil en GitHub</a>
+        <button type="button" class="btn btn-secondary btn-sm" id="cerrar-modal-pie">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
